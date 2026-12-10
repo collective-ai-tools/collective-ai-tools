@@ -526,6 +526,7 @@ Use these hashtags in search to filter out the tools
 
 ## E-Commerce
 
+- [Plykit](https://plykit.ai/product-studio) - AI Creative Studio for label-faithful product photography, multi-ratio static ads, and multi-model visual production. `#freemium` `#ecommerce` `#design`
 - [Shop Guru AI](https://www.shopguru.io/) - Analyze customer reviews, providing you with trusted answers based on specific product information. `#free`
 - [Xiyu](https://xiyu.taobao.com/) - Taobao ecosystem secure login entry gateway. 87 `#free`
 - [YOO Resume](https://yooresume.com/) - Taoist cultural products and ritual services. `#paid`
